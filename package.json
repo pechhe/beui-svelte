@@ -1,0 +1,70 @@
+{
+  "name": "beui-svelte",
+  "version": "0.1.0",
+  "description": "Svelte 5 (runes) port of beUI motion components — switch, radio group, morphing modal, action swap, command palette, toast stack — built on motion-sv.",
+  "license": "MIT",
+  "type": "module",
+  "svelte": "./src/lib/index.ts",
+  "types": "./src/lib/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/lib/index.ts",
+      "svelte": "./src/lib/index.ts"
+    },
+    "./components/*": {
+      "types": "./src/lib/components/*",
+      "svelte": "./src/lib/components/*"
+    },
+    "./hooks": {
+      "types": "./src/lib/hooks/index.ts",
+      "svelte": "./src/lib/hooks/index.ts"
+    },
+    "./ease": {
+      "types": "./src/lib/ease.ts",
+      "svelte": "./src/lib/ease.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "package": "svelte-package",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+  },
+  "keywords": [
+    "svelte",
+    "svelte5",
+    "sveltekit",
+    "motion",
+    "framer-motion",
+    "animation",
+    "beui",
+    "components",
+    "shadcn",
+    "tailwind"
+  ],
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.4",
+    "@lucide/svelte": "^0.460.0"
+  },
+  "peerDependencies": {
+    "svelte": "^5.0.0",
+    "motion-sv": "^0.1.12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pechhe/beui-svelte.git"
+  },
+  "homepage": "https://github.com/pechhe/beui-svelte",
+  "bugs": {
+    "url": "https://github.com/pechhe/beui-svelte/issues"
+  },
+  "author": "Henry Petch"
+}
